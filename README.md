@@ -1,6 +1,6 @@
 # Jarvis Windows Assistant
 
-[![Checks](https://github.com/hetpatel-dev17/jarvis-windows-assistant/actions/workflows/checks.yml/badge.svg)](https://github.com/hetpatel-dev17/jarvis-windows-assistant/actions/workflows/checks.yml)
+[![Checks](https://github.com/Het-Patel1703/jarvis-windows-assistant/actions/workflows/checks.yml/badge.svg)](https://github.com/Het-Patel1703/jarvis-windows-assistant/actions/workflows/checks.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 A personal Windows assistant that finds local files from remembered name fragments, opens documents and media, and controls selected website workflows through voice or text.
@@ -36,7 +36,7 @@ Requirements: Windows 10/11 x64, [Git for Windows](https://git-scm.com/downloads
 6. Use **Open normal sign-in browser**. Sign in to the websites yourself. Close that dedicated browser window. Click **Finish sign-in** in Jarvis.
 
 ```powershell
-git clone https://github.com/hetpatel-dev17/jarvis-windows-assistant.git
+git clone https://github.com/Het-Patel1703/jarvis-windows-assistant.git
 cd jarvis-windows-assistant
 .\Setup-Windows.ps1
 ```
@@ -113,7 +113,7 @@ See [architecture](docs/ARCHITECTURE.md), [contributing](CONTRIBUTING.md), and [
 
 ## Credits and license
 
-Maintained by [hetpatel-dev17](https://github.com/hetpatel-dev17). Development uses AI coding assistance, with verification recorded separately from claims of functionality.
+Maintained by [Het-Patel1703](https://github.com/Het-Patel1703). Development uses AI coding assistance, with verification recorded separately from claims of functionality.
 
 OpenJarvis supplies the agent framework, Ollama engine integration, and speech backends. The custom Windows operator, local UI, and focused workflow integrations live here. See [NOTICE](NOTICE) and the [Apache-2.0 license](LICENSE).
 
